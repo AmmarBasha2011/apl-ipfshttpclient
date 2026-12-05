@@ -1,0 +1,20 @@
+{
+  "name": "ipfshttpclient",
+  "package": "ipfshttpclient",
+  "version": "1.0.0",
+  "title": "مكتبة ipfshttpclient — مكتبة ipfshttpclient للغة APL للغة APL",
+  "description": "مكتبة ipfshttpclient للغة APL. كلمات عربية للغة APL تلف حزمة ipfshttpclient.",
+  "entry": "ipfshttpclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ipfshttpclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ipfshttpclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ipfshttpclient"
+}
